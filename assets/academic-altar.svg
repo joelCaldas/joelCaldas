@@ -1,0 +1,67 @@
+<svg width="960" height="196" viewBox="0 0 960 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="altarBg" x1="0" y1="0" x2="960" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0E1B"/>
+      <stop offset="100%" stop-color="#11172B"/>
+    </linearGradient>
+    <linearGradient id="trackGrad" x1="120" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D28B"/>
+      <stop offset="42%" stop-color="#38D9F5"/>
+      <stop offset="72%" stop-color="#A78BFA" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6E7C99" stop-opacity="0.35"/>
+    </linearGradient>
+    <style>
+      .ey { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10.5px; fill: #D8B268; letter-spacing: 2px; font-weight: 600; }
+      .tier { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 1.2px; font-weight: 700; }
+      .deg { font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; font-size: 12.5px; fill: #F4F1EA; font-weight: 700; }
+      .sub { font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; font-size: 11px; fill: #A8B5CE; }
+      .st { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.8px; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="194" rx="18" fill="url(#altarBg)" stroke="#D8B268" stroke-opacity="0.32" stroke-width="1.2"/>
+  <text x="30" y="31" class="ey">ALTAR DA ACADEMIA // TRILHA DE QUALIFICAÇÕES (4 GRAUS)</text>
+
+  <!-- Connection Track -->
+  <line x1="128" y1="62" x2="832" y2="62" stroke="url(#trackGrad)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Node 1: Graduação -->
+  <circle cx="128" cy="62" r="11" fill="#F2D28B" fill-opacity="0.22" stroke="#F2D28B" stroke-width="2"/>
+  <circle cx="128" cy="62" r="4.5" fill="#F2D28B"/>
+  <rect x="24" y="84" width="212" height="94" rx="12" fill="#161E36" fill-opacity="0.72" stroke="#F2D28B" stroke-opacity="0.55"/>
+  <text x="38" y="103" class="tier" fill="#F2D28B">01 · GRADUAÇÃO</text>
+  <text x="38" y="123" class="deg">Sistemas de Informação</text>
+  <text x="38" y="140" class="sub">FACI Wyden · Belém, PA</text>
+  <rect x="38" y="150" width="118" height="19" rx="9" fill="#F2D28B" fill-opacity="0.14"/>
+  <text x="97" y="163" text-anchor="middle" class="st" fill="#F2D28B">EM CONCLUSÃO · 2026</text>
+
+  <!-- Node 2: Pós-Graduação -->
+  <circle cx="362" cy="62" r="11" fill="#38D9F5" fill-opacity="0.22" stroke="#38D9F5" stroke-width="2"/>
+  <circle cx="362" cy="62" r="4.5" fill="#38D9F5"/>
+  <rect x="256" y="84" width="212" height="94" rx="12" fill="#161E36" fill-opacity="0.72" stroke="#38D9F5" stroke-opacity="0.5"/>
+  <text x="270" y="103" class="tier" fill="#38D9F5">02 · PÓS-GRADUAÇÃO</text>
+  <text x="270" y="123" class="deg">Engenharia de IA Aplicada</text>
+  <text x="270" y="140" class="sub">UNIPDS · Turma 2026</text>
+  <rect x="270" y="150" width="106" height="19" rx="9" fill="#38D9F5" fill-opacity="0.14"/>
+  <text x="323" y="163" text-anchor="middle" class="st" fill="#38D9F5">EM ANDAMENTO</text>
+
+  <!-- Node 3: Mestrado -->
+  <circle cx="598" cy="62" r="10" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-width="1.8"/>
+  <circle cx="598" cy="62" r="3.5" fill="#A78BFA"/>
+  <rect x="492" y="84" width="212" height="94" rx="12" fill="#0E1426" fill-opacity="0.72" stroke="#A78BFA" stroke-opacity="0.35"/>
+  <text x="506" y="103" class="tier" fill="#A78BFA">03 · MESTRADO</text>
+  <text x="506" y="123" class="deg">IA &amp; Sist. Distribuídos</text>
+  <text x="506" y="140" class="sub">Pesquisa em Edge AI &amp; IoT</text>
+  <rect x="506" y="150" width="112" height="19" rx="9" fill="#A78BFA" fill-opacity="0.14"/>
+  <text x="562" y="163" text-anchor="middle" class="st" fill="#A78BFA">PRÓXIMA JORNADA</text>
+
+  <!-- Node 4: Doutorado -->
+  <circle cx="832" cy="62" r="10" fill="#6E7C99" fill-opacity="0.16" stroke="#6E7C99" stroke-width="1.5"/>
+  <circle cx="832" cy="62" r="3" fill="#6E7C99"/>
+  <rect x="726" y="84" width="210" height="94" rx="12" fill="#0E1426" fill-opacity="0.62" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="740" y="103" class="tier" fill="#8494B2">04 · DOUTORADO</text>
+  <text x="740" y="123" class="deg">Computação Aplicada</text>
+  <text x="740" y="140" class="sub">Grão-Mestre em Pesquisa</text>
+  <rect x="740" y="150" width="98" height="19" rx="9" fill="#FFFFFF" fill-opacity="0.06"/>
+  <text x="789" y="163" text-anchor="middle" class="st" fill="#8494B2">TRILHA FUTURA</text>
+</svg>

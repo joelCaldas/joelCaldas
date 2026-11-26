@@ -1,0 +1,69 @@
+<svg width="960" height="148" viewBox="0 0 960 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070912"/>
+      <stop offset="50%" stop-color="#0D1326"/>
+      <stop offset="100%" stop-color="#070912"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D8B268" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#D8B268" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#F2D28B" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#D8B268" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#D8B268" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38D9F5"/>
+      <stop offset="100%" stop-color="#D8B268"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .eyebrow { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #38D9F5; letter-spacing: 3px; font-weight: 600; }
+      .title { font-family: 'Cinzel', Georgia, 'Times New Roman', serif; font-size: 34px; fill: #F4F1EA; letter-spacing: 5px; font-weight: 700; }
+      .subtitle { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 13.5px; fill: #D8B268; letter-spacing: 1.4px; font-weight: 500; }
+      .cta { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10.5px; fill: #F2D28B; letter-spacing: 1.8px; font-weight: 600; }
+      .spin { transform-origin: 54px 74px; animation: spinAnim 22s linear infinite; }
+      .spinR { transform-origin: 906px 74px; animation: spinAnimRev 22s linear infinite; }
+      .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
+      @keyframes spinAnim { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinAnimRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes pulseGlow { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="146" rx="16" fill="url(#bgGrad)" stroke="#D8B268" stroke-opacity="0.32" stroke-width="1.2"/>
+  <rect x="24" y="14" width="912" height="1" fill="url(#goldLine)" opacity="0.5"/>
+  <rect x="24" y="133" width="912" height="1" fill="url(#goldLine)" opacity="0.5"/>
+
+  <!-- Ornate Left Arcane Ring -->
+  <g class="spin" opacity="0.72">
+    <circle cx="54" cy="74" r="24" stroke="#D8B268" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="54" cy="74" r="16" stroke="#38D9F5" stroke-width="0.9" stroke-opacity="0.65"/>
+    <path d="M54 46L57 54L54 62L51 54Z" fill="#F2D28B"/>
+    <path d="M54 86L57 94L54 102L51 94Z" fill="#38D9F5"/>
+  </g>
+  <circle cx="54" cy="74" r="3.2" fill="#38D9F5" filter="url(#glow)" class="pulse"/>
+
+  <!-- Ornate Right Arcane Ring -->
+  <g class="spinR" opacity="0.72">
+    <circle cx="906" cy="74" r="24" stroke="#D8B268" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="906" cy="74" r="16" stroke="#38D9F5" stroke-width="0.9" stroke-opacity="0.65"/>
+    <path d="M906 46L909 54L906 62L903 54Z" fill="#F2D28B"/>
+    <path d="M906 86L909 94L906 102L903 94Z" fill="#38D9F5"/>
+  </g>
+  <circle cx="906" cy="74" r="3.2" fill="#38D9F5" filter="url(#glow)" class="pulse"/>
+
+  <!-- Editorial Title Lockup -->
+  <text x="480" y="39" text-anchor="middle" class="eyebrow">NV. 25 · TECHNO-MAGE · SANTUÁRIO ARCANO DO CÓDIGO</text>
+  <text x="480" y="80" text-anchor="middle" class="title">JOEL CALDAS FRANÇA</text>
+  <text x="480" y="106" text-anchor="middle" class="subtitle">Arquimago Full-Stack · IA Local (Ollama / Gemma) · Sistemas Distribuídos · IoT</text>
+
+  <!-- Subtle Interactive 3D Portal Cue -->
+  <text x="480" y="126" text-anchor="middle" class="cta">✦  BELÉM, PA — BRASIL  ·  CLIQUE NO BANNER ABAIXO PARA ENTRAR NO PORTFÓLIO 3D WEBGL  ✦</text>
+</svg>
